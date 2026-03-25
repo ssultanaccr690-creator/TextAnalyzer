@@ -19,24 +19,21 @@
         function analyzeText() {
             let text = document.getElementById("textInput").value;
 
-            // empty check
+            
             if (text.trim() === "") {
                 document.getElementById("output").innerHTML = "Enter text first!";
                 return;
             }
 
-            // count
+        
             let charCount = text.length;
             let wordCount = text.trim().split(/\s+/).length;
 
-            // reverse
+            
             let reversed = text.split("").reverse().join("");
 
-            // show result
-            document.getElementById("output").innerHTML =
-                "Characters: " + charCount + "<br>" +
-                "Words: " + wordCount + "<br><br>" +
-                "Reversed:<br>" + reversed;
+            
+            document.getElementById("output").innerHTML = "Characters: " + charCount + "<br>" +"Words: " + wordCount + "<br><br>" +"Reversed:<br>" + reversed;
         }
     </script>
     
